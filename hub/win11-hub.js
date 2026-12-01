@@ -251,7 +251,10 @@ class Model {
         const bytes = await session.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
         if (msg.get_status() !== Soup.Status.OK)
             throw new Error(`GitHub respondeu ${msg.get_status()}`);
-        const tmp = GLib.dir_make_tmp('win11-hub-XXXXXX');
+        // ao lado da pasta final: mover entre discos (ex.: /tmp) não funciona para pastas
+        const tmp = `${ROOT}.new-${GLib.uuid_string_random().slice(0, 8)}`;
+        if (GLib.mkdir_with_parents(tmp, 0o755) !== 0)
+            throw new Error('não foi possível criar a pasta temporária');
         const tar = GLib.build_filenamev([tmp, 'src.tar.gz']);
         GLib.file_set_contents(tar, bytes.get_data());
         await run(['tar', '-xzf', tar, '-C', tmp, '--strip-components=1']);
@@ -279,12 +282,17 @@ class Model {
     // Troca a pasta raiz pela nova (só no modo instalado)
     replaceRoot(newRoot) {
         GLib.file_set_contents(GLib.build_filenamev([newRoot, '.installed']), '');
-        const backup = `${ROOT}.old`;
-        const b = Gio.File.new_for_path(backup);
+        const root = Gio.File.new_for_path(ROOT);
+        const b = Gio.File.new_for_path(`${ROOT}.old`);
         if (b.query_exists(null))
             deleteRecursive(b);
-        Gio.File.new_for_path(ROOT).move(b, Gio.FileCopyFlags.NONE, null, null);
-        Gio.File.new_for_path(newRoot).move(Gio.File.new_for_path(ROOT), Gio.FileCopyFlags.NONE, null, null);
+        root.move(b, Gio.FileCopyFlags.NONE, null, null);
+        try {
+            Gio.File.new_for_path(newRoot).move(root, Gio.FileCopyFlags.NONE, null, null);
+        } catch (e) {
+            b.move(root, Gio.FileCopyFlags.NONE, null, null);   // desfaz: volta a versão anterior
+            throw e;
+        }
         deleteRecursive(b);
     }
 }
