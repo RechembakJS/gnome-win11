@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Win11 Hub
+Comment=Instale e gerencie as extensões estilo Windows 11
+Exec=@BIN@
+Icon=io.github.win11hub.Hub
+Categories=Settings;DesktopSettings;GTK;
+Keywords=windows;extensões;extensions;menu;barra;taskbar;
+StartupNotify=true

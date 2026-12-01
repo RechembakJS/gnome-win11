@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="task-view">
+  <schema id="org.gnome.shell.extensions.task-view" path="/org/gnome/shell/extensions/task-view/">
+
+    <!-- Janelas -->
+    <key name="window-cards" type="b">
+      <default>true</default>
+      <summary>Janelas em cartões (título em cima, X ao passar o mouse)</summary>
+    </key>
+    <key name="search" type="s">
+      <default>'off'</default>
+      <summary>Busca: off (desligada), type (aparece ao digitar) ou show (sempre visível)</summary>
+    </key>
+    <key name="show-dash" type="b">
+      <default>false</default>
+      <summary>Mostrar o dock (dash) do GNOME</summary>
+    </key>
+
+    <!-- Áreas de trabalho -->
+    <key name="show-strip" type="b">
+      <default>true</default>
+      <summary>Mostrar a faixa de áreas de trabalho</summary>
+    </key>
+    <key name="strip-size" type="i">
+      <range min="56" max="180"/>
+      <default>96</default>
+      <summary>Altura das miniaturas da faixa (px)</summary>
+    </key>
+    <key name="hover-switch" type="b">
+      <default>true</default>
+      <summary>Mostrar as janelas da área ao passar o mouse na miniatura</summary>
+    </key>
+
+    <!-- Aparência -->
+    <key name="theme" type="s">
+      <default>'system'</default>
+      <summary>Tema: system, light ou dark</summary>
+    </key>
+    <key name="accent" type="s">
+      <default>'system'</default>
+      <summary>Cor de destaque: system ou blue</summary>
+    </key>
+    <key name="background" type="s">
+      <default>'blur'</default>
+      <summary>Fundo: blur (desfocado), dim (só escurecido) ou gnome (original)</summary>
+    </key>
+    <key name="blur-radius" type="i">
+      <range min="0" max="100"/>
+      <default>40</default>
+      <summary>Intensidade do desfoque (px)</summary>
+    </key>
+    <key name="dim" type="i">
+      <range min="0" max="90"/>
+      <default>35</default>
+      <summary>Intensidade do véu sobre o papel de parede (%)</summary>
+    </key>
+  </schema>
+</schemalist>

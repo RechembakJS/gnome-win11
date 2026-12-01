@@ -1,0 +1,11 @@
+{
+  "uuid": "action-center@local",
+  "name": "Central de ações (estilo Windows 11)",
+  "description": "Central de notificações com calendário e Configurações rápidas no visual do Windows 11. Abre pelo relógio e pelos ícones de status da barra (taskbar@local) ou por Super+N / Super+A. Reaproveita os menus do próprio GNOME.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.action-center"
+}

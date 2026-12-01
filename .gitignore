@@ -1,0 +1,5 @@
+# ambientes de teste (headless) e arquivos gerados
+**/tests/.run/
+*/schemas/gschemas.compiled
+dist/
+__pycache__/

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="action-center">
+  <schema id="org.gnome.shell.extensions.action-center" path="/org/gnome/shell/extensions/action-center/">
+
+    <!-- Aparência -->
+    <key name="theme" type="s">
+      <default>'system'</default>
+      <summary>Tema: system, light ou dark</summary>
+    </key>
+    <key name="accent" type="s">
+      <default>'system'</default>
+      <summary>Cor de destaque: system ou blue</summary>
+    </key>
+    <key name="opacity" type="i">
+      <range min="60" max="100"/>
+      <default>97</default>
+      <summary>Opacidade do fundo dos painéis (%)</summary>
+    </key>
+    <key name="corner-radius" type="i">
+      <range min="0" max="24"/>
+      <default>10</default>
+      <summary>Arredondamento dos cantos dos painéis (px)</summary>
+    </key>
+    <key name="gap" type="i">
+      <range min="0" max="48"/>
+      <default>12</default>
+      <summary>Distância entre o painel e a barra / borda da tela (px)</summary>
+    </key>
+    <key name="animations" type="b">
+      <default>true</default>
+      <summary>Animação de deslizar ao abrir</summary>
+    </key>
+
+    <!-- Configurações rápidas -->
+    <key name="qs-columns" type="i">
+      <range min="2" max="4"/>
+      <default>3</default>
+      <summary>Colunas de botões nas Configurações rápidas</summary>
+    </key>
+    <key name="hidden-toggles" type="as">
+      <default>[]</default>
+      <summary>Botões ocultos (ids: wifi, wired, vpn, bluetooth, airplane, dnd, dark, night-light, power-mode, keyboard, rotation, …)</summary>
+    </key>
+
+    <!-- Notificações -->
+    <key name="show-calendar" type="b">
+      <default>true</default>
+      <summary>Mostrar o calendário abaixo das notificações</summary>
+    </key>
+    <key name="show-events" type="b">
+      <default>false</default>
+      <summary>Mostrar eventos, relógios mundiais e clima abaixo do calendário</summary>
+    </key>
+
+    <!-- Atalhos -->
+    <key name="notifications-shortcut" type="as">
+      <default><![CDATA[['<Super>n']]]></default>
+      <summary>Atalho da Central de notificações</summary>
+    </key>
+    <key name="quick-settings-shortcut" type="as">
+      <default><![CDATA[['<Super>a']]]></default>
+      <summary>Atalho das Configurações rápidas</summary>
+    </key>
+  </schema>
+</schemalist>

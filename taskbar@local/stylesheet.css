@@ -1,0 +1,256 @@
+/* Barra de tarefas – estilo Windows 11. Tema escuro por padrão; .tb-light sobrepõe. */
+
+#panel.tb-bar {
+  background-color: rgba(36, 36, 38, 0.95);
+  font-weight: normal;
+  font-size: 9pt;
+  color: #ffffff;
+  padding: 0 0 0 12px;
+  transition-duration: 0ms;
+}
+
+/* Borda só do lado de dentro da tela; flutuando, borda inteira e sombra */
+#panel.tb-bar.tb-pos-bottom { border-top: 1px solid rgba(255, 255, 255, 0.08); }
+#panel.tb-bar.tb-pos-top { border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+#panel.tb-bar.tb-pos-left { border-right: 1px solid rgba(255, 255, 255, 0.08); }
+#panel.tb-bar.tb-pos-right { border-left: 1px solid rgba(255, 255, 255, 0.08); }
+#panel.tb-bar.tb-floating {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  padding: 0 6px;
+}
+#panel.tb-bar.tb-vertical { padding: 12px 0 0 0; }
+#panel.tb-bar.tb-vertical.tb-floating { padding: 6px 0; }
+
+.tb-main { spacing: 4px; }
+.tb-apps { spacing: 4px; }
+.tb-start-slot { spacing: 0; }
+.tb-right { spacing: 2px; }
+.tb-tray, .tb-status, .tb-clock-slot { spacing: 0; }
+
+/* Botões de app */
+.tb-app {
+  border-radius: 4px;
+  padding: 0;
+  color: #ffffff;
+  transition-duration: 100ms;
+}
+.tb-app:hover, .tb-app:focus { background-color: rgba(255, 255, 255, 0.06); }
+.tb-app:active { background-color: rgba(255, 255, 255, 0.03); }
+.tb-app.tb-focused { background-color: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.05); }
+.tb-app.tb-focused:hover { background-color: rgba(255, 255, 255, 0.10); }
+.tb-app-inner { spacing: 8px; }
+.tb-window { padding: 0 10px; min-width: 120px; }
+.tb-app-label { font-size: 9pt; max-width: 150px; }
+
+/* Indicador embaixo do ícone */
+.tb-indicator {
+  width: 6px;
+  height: 3px;
+  border-radius: 2px;
+  margin-bottom: 2px;
+  background-color: rgba(255, 255, 255, 0.55);
+}
+.tb-focused .tb-indicator { width: 16px; background-color: -st-accent-color; }
+.tb-attention .tb-indicator { width: 16px; background-color: #f5a623; }
+.tb-pos-top .tb-indicator { margin-bottom: 0; margin-top: 2px; }
+.tb-vertical .tb-indicator { width: 3px; height: 6px; margin: 0; }
+.tb-pos-left .tb-indicator { margin-left: 2px; }
+.tb-pos-right .tb-indicator { margin-right: 2px; }
+.tb-vertical .tb-focused .tb-indicator,
+.tb-vertical .tb-attention .tb-indicator { width: 3px; height: 16px; }
+.tb-accent-blue .tb-focused .tb-indicator { background-color: #4cc2ff; }
+
+/* Itens trazidos da barra do GNOME (relógio, status, bandeja, Iniciar) */
+#panel.tb-bar .panel-button {
+  border: none;
+  border-radius: 4px;
+  box-shadow: none;
+  background-color: transparent;
+  font-weight: normal;
+  color: #ffffff;
+  margin: 4px 0;
+  -natural-hpadding: 8px;
+  -minimum-hpadding: 4px;
+}
+#panel.tb-bar .panel-button:hover,
+#panel.tb-bar .panel-button:focus { background-color: rgba(255, 255, 255, 0.06); box-shadow: none; }
+#panel.tb-bar .panel-button:active,
+#panel.tb-bar .panel-button:checked { background-color: rgba(255, 255, 255, 0.09); box-shadow: none; }
+#panel.tb-bar .panel-button .system-status-icon { icon-size: 16px; margin: 0 2px; padding: 0 2px; }
+/* Barra vertical: botões empilhados */
+#panel.tb-bar.tb-vertical .panel-button {
+  margin: 0 4px;
+  padding: 6px 0;
+  -natural-hpadding: 2px;
+  -minimum-hpadding: 0;
+}
+#panel.tb-bar.tb-vertical .panel-button .system-status-icon { margin: 2px 0; padding: 2px 0; }
+#panel.tb-bar.tb-vertical .panel-button.tb-start { padding: 0; }
+
+#panel.tb-bar .panel-button.tb-start { -natural-hpadding: 0; -minimum-hpadding: 0; margin: 0; }
+#panel.tb-bar .panel-button.tb-start:hover { background-color: rgba(255, 255, 255, 0.06); }
+
+/* Relógio de duas linhas */
+#panel.tb-bar .panel-button.tb-clock-button { -natural-hpadding: 10px; }
+#panel.tb-bar.tb-vertical .panel-button.tb-clock-button { -natural-hpadding: 0; }
+#panel.tb-bar .panel-button.tb-clock-button .clock { box-shadow: none; border: none; }
+#panel.tb-bar .panel-button.tb-clock-button:hover .tb-clock,
+#panel.tb-bar .panel-button.tb-clock-button:checked .tb-clock { background-color: transparent; }
+.tb-clock { spacing: 0; padding: 0 2px; }
+.tb-clock-time, .tb-clock-date { font-size: 9pt; font-weight: normal; text-align: right; }
+
+/* Mostrar área de trabalho: faixa fina no canto */
+.tb-desktop {
+  width: 10px;
+  margin-left: 6px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 0;
+}
+.tb-desktop:hover { background-color: rgba(255, 255, 255, 0.06); }
+.tb-vertical .tb-desktop {
+  width: 0;
+  height: 10px;
+  margin: 6px 0 0 0;
+  border-left: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+.tb-floating .tb-desktop { border-radius: 0 4px 4px 0; }
+.tb-vertical.tb-floating .tb-desktop { border-radius: 0 0 4px 4px; }
+
+/* Popups (menu de contexto) – mesmo visual do .sm-popup do menu Iniciar */
+.tb-popup {
+  min-width: 220px;
+  padding: 4px;
+  background-color: rgba(44, 44, 44, 0.99);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  font-size: 10pt;
+}
+.tb-popup-item { border-radius: 4px; padding: 7px 12px; color: #ffffff; }
+.tb-popup-item:hover, .tb-popup-item:focus { background-color: rgba(255, 255, 255, 0.08); }
+.tb-popup-content { spacing: 12px; }
+.tb-popup-icon { icon-size: 16px; }
+.tb-popup-label { font-size: 9.5pt; }
+.tb-popup-separator { height: 1px; margin: 4px 8px; background-color: rgba(255, 255, 255, 0.10); }
+
+/* Prévia das janelas */
+.tb-preview {
+  padding: 6px;
+  spacing: 4px;
+  background-color: rgba(44, 44, 44, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+.tb-preview-item { padding: 4px 6px 8px 6px; border-radius: 6px; spacing: 6px; }
+.tb-preview-item:hover { background-color: rgba(255, 255, 255, 0.06); }
+.tb-preview-focused { background-color: rgba(255, 255, 255, 0.04); }
+.tb-preview-header { spacing: 4px; max-width: 220px; }
+.tb-preview-title-box { spacing: 8px; }
+.tb-preview-title { font-size: 9pt; max-width: 170px; }
+.tb-preview-close { border-radius: 4px; width: 24px; height: 24px; color: #ffffff; }
+.tb-preview-close:hover { background-color: #c42b1c; }
+.tb-preview-close-icon { icon-size: 12px; }
+.tb-preview-thumb { border-radius: 4px; }
+
+/* ------------------------------------------------------------------ */
+/* Tema claro                                                          */
+#panel.tb-bar.tb-light { color: #1b1b1b; }
+#panel.tb-bar.tb-light.tb-pos-bottom { border-top: 1px solid rgba(0, 0, 0, 0.08); }
+#panel.tb-bar.tb-light.tb-pos-top { border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+#panel.tb-bar.tb-light.tb-pos-left { border-right: 1px solid rgba(0, 0, 0, 0.08); }
+#panel.tb-bar.tb-light.tb-pos-right { border-left: 1px solid rgba(0, 0, 0, 0.08); }
+#panel.tb-bar.tb-light.tb-floating { border: 1px solid rgba(0, 0, 0, 0.10); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18); }
+.tb-light .tb-app { color: #1b1b1b; }
+.tb-light .tb-app:hover, .tb-light .tb-app:focus { background-color: rgba(0, 0, 0, 0.05); }
+.tb-light .tb-app:active { background-color: rgba(0, 0, 0, 0.03); }
+.tb-light .tb-app.tb-focused { background-color: rgba(255, 255, 255, 0.75); border: 1px solid rgba(0, 0, 0, 0.06); }
+.tb-light .tb-app.tb-focused:hover { background-color: rgba(255, 255, 255, 1); }
+.tb-light .tb-indicator { background-color: rgba(0, 0, 0, 0.45); }
+.tb-light .tb-focused .tb-indicator { background-color: -st-accent-color; }
+.tb-light.tb-accent-blue .tb-focused .tb-indicator { background-color: #0067c0; }
+.tb-light .tb-attention .tb-indicator { background-color: #d48806; }
+
+#panel.tb-bar.tb-light .panel-button { color: #1b1b1b; }
+#panel.tb-bar.tb-light .panel-button:hover,
+#panel.tb-bar.tb-light .panel-button:focus,
+#panel.tb-bar.tb-light .panel-button.tb-start:hover { background-color: rgba(0, 0, 0, 0.05); }
+#panel.tb-bar.tb-light .panel-button:active,
+#panel.tb-bar.tb-light .panel-button:checked { background-color: rgba(0, 0, 0, 0.08); }
+.tb-light .sm-icon-theme { color: #1b1b1b; }
+/* O tema Yaru (Ubuntu) força ícones de status claros com !important,
+   porque a barra dele é sempre escura. */
+#panel.tb-bar.tb-light .system-status-icon { color: #1b1b1b !important; }
+#panel.tb-bar .system-status-icon.privacy-indicator { color: #ff7800 !important; }
+/* Ícone do botão Iniciar (start-menu@local) mantém a cor escolhida */
+#panel.tb-bar .system-status-icon.sm-icon-accent { color: -st-accent-color !important; }
+#panel.tb-bar .system-status-icon.sm-icon-blue { color: #4cc2ff !important; }
+#panel.tb-bar.tb-light .system-status-icon.sm-icon-blue { color: #0067c0 !important; }
+
+.tb-light .tb-desktop { border-left: 1px solid rgba(0, 0, 0, 0.18); }
+.tb-light.tb-vertical .tb-desktop { border-left: none; border-top: 1px solid rgba(0, 0, 0, 0.18); }
+.tb-light .tb-desktop:hover { background-color: rgba(0, 0, 0, 0.05); }
+
+.tb-light .tb-popup {
+  background-color: rgba(249, 249, 249, 0.99);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  color: #1b1b1b;
+}
+.tb-light .tb-popup-item { color: #1b1b1b; }
+.tb-light .tb-popup-item:hover, .tb-light .tb-popup-item:focus { background-color: rgba(0, 0, 0, 0.05); }
+.tb-light .tb-popup-separator { background-color: rgba(0, 0, 0, 0.08); }
+
+.tb-light .tb-preview {
+  background-color: rgba(249, 249, 249, 0.98);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  color: #1b1b1b;
+}
+.tb-light .tb-preview-item:hover { background-color: rgba(0, 0, 0, 0.05); }
+.tb-light .tb-preview-focused { background-color: rgba(0, 0, 0, 0.03); }
+.tb-light .tb-preview-close { color: #1b1b1b; }
+.tb-light .tb-preview-close:hover { background-color: #c42b1c; color: #ffffff; }
+
+/* ------------------------------------------------------------------ */
+/* Visão de tarefas                                                    */
+#panel.tb-bar .panel-button.tb-taskview { -natural-hpadding: 0; -minimum-hpadding: 0; margin: 0; padding: 0; }
+.tb-taskview-icon { icon-size: 18px; }
+
+/* Widget de clima */
+#panel.tb-bar .panel-button.tb-weather { -natural-hpadding: 8px; -minimum-hpadding: 4px; }
+#panel.tb-bar.tb-vertical .panel-button.tb-weather { -natural-hpadding: 0; padding: 6px 0; }
+.tb-weather-box { spacing: 8px; }
+.tb-vertical .tb-weather-box { spacing: 2px; }
+#panel.tb-bar .tb-weather-icon,
+#panel.tb-bar .panel-button .tb-weather-icon { icon-size: 22px; margin: 0; padding: 0; }
+.tb-weather-temp { font-size: 9pt; font-weight: 600; }
+.tb-weather-summary { font-size: 8.5pt; color: rgba(255, 255, 255, 0.7); max-width: 140px; }
+.tb-light .tb-weather-summary { color: rgba(0, 0, 0, 0.6); }
+
+/* Painel do clima */
+.tb-weather-panel { min-width: 320px; padding: 12px; }
+.tb-wpanel { spacing: 8px; }
+.tb-wpanel-city { font-size: 9pt; color: rgba(255, 255, 255, 0.7); padding: 0 4px; }
+.tb-wpanel-now { spacing: 12px; padding: 4px; }
+.tb-wpanel-icon { icon-size: 48px; }
+.tb-wpanel-temp { font-size: 26pt; font-weight: 300; }
+.tb-wpanel-summary { font-size: 10.5pt; }
+.tb-wpanel-forecast {
+  spacing: 4px;
+  padding: 8px 4px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.tb-wpanel-hour { spacing: 4px; }
+.tb-wpanel-hour-time { font-size: 8.5pt; color: rgba(255, 255, 255, 0.7); }
+.tb-wpanel-hour-icon { icon-size: 20px; }
+.tb-wpanel-hour-temp { font-size: 9pt; }
+.tb-wpanel-msg { padding: 12px 4px; color: rgba(255, 255, 255, 0.7); }
+.tb-wpanel-footer { spacing: 4px; padding-top: 4px; }
+.tb-light .tb-wpanel-city, .tb-light .tb-wpanel-hour-time, .tb-light .tb-wpanel-msg { color: rgba(0, 0, 0, 0.6); }
+.tb-light .tb-wpanel-forecast { background-color: rgba(0, 0, 0, 0.04); }

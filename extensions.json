@@ -1,0 +1,47 @@
+{
+  "repo": "RechembakJS/gnome-win11",
+  "branch": "main",
+  "extensions": [
+    {
+      "uuid": "start-menu@local",
+      "name": "Menu Iniciar",
+      "description": "Menu Iniciar no estilo do Windows 11, com busca, fixados e recomendados.",
+      "icon": "start-here-symbolic",
+      "conflicts": [
+        "arcmenu@arcmenu.com"
+      ]
+    },
+    {
+      "uuid": "taskbar@local",
+      "name": "Barra de tarefas",
+      "description": "Barra inferior com apps, bandeja, relógio e o botão Iniciar.",
+      "icon": "view-dual-symbolic",
+      "conflicts": [
+        "dash-to-panel@jderose9.github.com",
+        "ubuntu-dock@ubuntu.com",
+        "dash-to-dock@micxgx.gmail.com"
+      ]
+    },
+    {
+      "uuid": "action-center@local",
+      "name": "Central de ações",
+      "description": "Configurações rápidas e central de notificações no estilo do Windows 11.",
+      "icon": "emblem-system-symbolic",
+      "conflicts": []
+    },
+    {
+      "uuid": "task-view@local",
+      "name": "Visão de tarefas",
+      "description": "Visão das janelas e áreas de trabalho no estilo do Windows 11.",
+      "icon": "view-grid-symbolic",
+      "conflicts": []
+    },
+    {
+      "uuid": "search@local",
+      "name": "Pesquisa com IA",
+      "description": "Caixa Pesquisar na barra, pesquisa local e mini chat com IA.",
+      "icon": "system-search-symbolic",
+      "conflicts": []
+    }
+  ]
+}

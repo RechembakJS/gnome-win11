@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="start-menu">
+  <schema id="org.gnome.shell.extensions.start-menu" path="/org/gnome/shell/extensions/start-menu/">
+
+    <!-- Botão -->
+    <key name="icon" type="s">
+      <default>'squares'</default>
+      <summary>Ícone do botão: squares, dots, circle, distro, grid ou custom</summary>
+    </key>
+    <key name="custom-icon" type="s">
+      <default>''</default>
+      <summary>Caminho de um ícone próprio (SVG/PNG), usado quando icon = custom</summary>
+    </key>
+    <key name="icon-color" type="s">
+      <default>'accent'</default>
+      <summary>Cor do ícone: accent (cor de destaque), blue (azul) ou theme (cor do texto)</summary>
+    </key>
+    <key name="icon-size" type="i">
+      <range min="12" max="32"/>
+      <default>18</default>
+      <summary>Tamanho do ícone (px)</summary>
+    </key>
+    <key name="show-button" type="b">
+      <default>true</default>
+      <summary>Mostrar o botão na barra</summary>
+    </key>
+    <key name="super-key" type="b">
+      <default>true</default>
+      <summary>Abrir o menu com a tecla Super</summary>
+    </key>
+
+    <!-- Aparência -->
+    <key name="theme" type="s">
+      <default>'system'</default>
+      <summary>Tema: system, light ou dark</summary>
+    </key>
+    <key name="accent" type="s">
+      <default>'system'</default>
+      <summary>Cor de destaque: system ou blue</summary>
+    </key>
+    <key name="opacity" type="i">
+      <range min="60" max="100"/>
+      <default>97</default>
+      <summary>Opacidade do fundo do menu (%)</summary>
+    </key>
+    <key name="corner-radius" type="i">
+      <range min="0" max="24"/>
+      <default>10</default>
+      <summary>Arredondamento dos cantos (px)</summary>
+    </key>
+    <key name="gap" type="i">
+      <range min="0" max="64"/>
+      <default>12</default>
+      <summary>Distância entre o menu e a barra (px)</summary>
+    </key>
+    <key name="animations" type="b">
+      <default>true</default>
+      <summary>Animação ao abrir/fechar</summary>
+    </key>
+
+    <!-- Conteúdo -->
+    <key name="pinned-columns" type="i">
+      <range min="4" max="8"/>
+      <default>6</default>
+      <summary>Colunas da grade de fixados</summary>
+    </key>
+    <key name="pinned-rows" type="i">
+      <range min="1" max="6"/>
+      <default>3</default>
+      <summary>Linhas visíveis de fixados (o resto rola)</summary>
+    </key>
+    <key name="show-recommended" type="b">
+      <default>true</default>
+      <summary>Mostrar a seção Recomendado</summary>
+    </key>
+    <key name="recommended-mode" type="s">
+      <default>'apps'</default>
+      <summary>Aba aberta primeiro: apps (Recomendado) ou files (Arquivos recentes)</summary>
+    </key>
+    <key name="show-files-shortcut" type="b">
+      <default>true</default>
+      <summary>Atalho para Arquivos no rodapé</summary>
+    </key>
+    <key name="show-settings-shortcut" type="b">
+      <default>true</default>
+      <summary>Atalho para Configurações no rodapé</summary>
+    </key>
+    <key name="show-user-name" type="b">
+      <default>true</default>
+      <summary>Mostrar o nome do usuário no rodapé</summary>
+    </key>
+  </schema>
+</schemalist>

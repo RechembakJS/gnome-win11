@@ -1,0 +1,11 @@
+{
+  "uuid": "task-view@local",
+  "name": "Visão de tarefas (estilo Windows 11)",
+  "description": "Deixa a Visão geral do GNOME no estilo da Visão de tarefas do Windows 11: janelas em cartões, fundo desfocado, sem o dock e com a faixa de áreas de trabalho embaixo. Funciona junto com taskbar@local, start-menu@local e action-center@local.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.task-view"
+}

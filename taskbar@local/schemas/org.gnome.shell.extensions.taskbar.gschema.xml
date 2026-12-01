@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="taskbar">
+  <schema id="org.gnome.shell.extensions.taskbar" path="/org/gnome/shell/extensions/taskbar/">
+
+    <!-- Barra -->
+    <key name="position" type="s">
+      <default>'bottom'</default>
+      <summary>Posição da barra: bottom, top, left ou right</summary>
+    </key>
+    <key name="edge-margin" type="i">
+      <range min="0" max="64"/>
+      <default>0</default>
+      <summary>Distância entre a barra e a borda da tela (px)</summary>
+    </key>
+    <key name="length" type="i">
+      <range min="30" max="100"/>
+      <default>100</default>
+      <summary>Comprimento da barra (% da borda da tela)</summary>
+    </key>
+    <key name="fit-content" type="b">
+      <default>false</default>
+      <summary>Barra do tamanho do conteúdo</summary>
+    </key>
+    <key name="corner-radius" type="i">
+      <range min="0" max="32"/>
+      <default>0</default>
+      <summary>Arredondamento dos cantos da barra (px)</summary>
+    </key>
+    <key name="alignment" type="s">
+      <default>'center'</default>
+      <summary>Posição dos ícones: center ou left (início: esquerda ou topo)</summary>
+    </key>
+    <key name="bar-height" type="i">
+      <range min="32" max="72"/>
+      <default>48</default>
+      <summary>Espessura da barra (altura; largura se vertical) (px)</summary>
+    </key>
+    <key name="icon-size" type="i">
+      <range min="16" max="48"/>
+      <default>24</default>
+      <summary>Tamanho dos ícones dos apps (px)</summary>
+    </key>
+    <key name="auto-hide" type="b">
+      <default>false</default>
+      <summary>Ocultar a barra automaticamente</summary>
+    </key>
+    <key name="all-monitors" type="b">
+      <default>true</default>
+      <summary>Mostrar a barra em todos os monitores</summary>
+    </key>
+
+    <!-- Apps -->
+    <key name="group-windows" type="b">
+      <default>true</default>
+      <summary>Agrupar as janelas de um mesmo app num só botão</summary>
+    </key>
+    <key name="isolate-workspaces" type="b">
+      <default>false</default>
+      <summary>Mostrar só as janelas da área de trabalho atual</summary>
+    </key>
+    <key name="isolate-monitors" type="b">
+      <default>true</default>
+      <summary>Em vários monitores, cada barra mostra só as janelas do seu monitor</summary>
+    </key>
+    <key name="window-previews" type="b">
+      <default>true</default>
+      <summary>Prévia das janelas ao passar o mouse</summary>
+    </key>
+
+    <!-- Área à direita -->
+    <key name="show-tray" type="b">
+      <default>true</default>
+      <summary>Mostrar a bandeja (ícones de outros apps e extensões)</summary>
+    </key>
+    <key name="tray-contrast" type="b">
+      <default>true</default>
+      <summary>Repintar ícones de outros apps que somem no tema da barra</summary>
+    </key>
+    <key name="show-status" type="b">
+      <default>true</default>
+      <summary>Mostrar os ícones de status (rede, som, bateria)</summary>
+    </key>
+    <key name="show-clock" type="b">
+      <default>true</default>
+      <summary>Mostrar o relógio</summary>
+    </key>
+    <key name="show-date" type="b">
+      <default>true</default>
+      <summary>Mostrar a data abaixo da hora</summary>
+    </key>
+    <key name="show-desktop-button" type="b">
+      <default>true</default>
+      <summary>Botão mostrar área de trabalho no canto</summary>
+    </key>
+
+    <!-- Visão de tarefas e clima -->
+    <key name="show-task-view" type="b">
+      <default>true</default>
+      <summary>Botão Visão de tarefas ao lado do Iniciar</summary>
+    </key>
+    <key name="show-weather" type="b">
+      <default>true</default>
+      <summary>Widget de clima no canto oposto aos ícones</summary>
+    </key>
+    <key name="weather-auto" type="b">
+      <default>true</default>
+      <summary>Detectar o local do clima automaticamente</summary>
+    </key>
+    <key name="weather-city" type="s">
+      <default>''</default>
+      <summary>Nome da cidade do clima (quando não é automático)</summary>
+    </key>
+    <key name="weather-latitude" type="d">
+      <default>0</default>
+      <summary>Latitude da cidade do clima</summary>
+    </key>
+    <key name="weather-longitude" type="d">
+      <default>0</default>
+      <summary>Longitude da cidade do clima</summary>
+    </key>
+    <key name="weather-units" type="s">
+      <default>'c'</default>
+      <summary>Unidade da temperatura: c ou f</summary>
+    </key>
+
+    <!-- Aparência -->
+    <key name="theme" type="s">
+      <default>'system'</default>
+      <summary>Tema: system, light ou dark</summary>
+    </key>
+    <key name="accent" type="s">
+      <default>'system'</default>
+      <summary>Cor de destaque: system ou blue</summary>
+    </key>
+    <key name="opacity" type="i">
+      <range min="60" max="100"/>
+      <default>95</default>
+      <summary>Opacidade do fundo da barra (%)</summary>
+    </key>
+  </schema>
+</schemalist>

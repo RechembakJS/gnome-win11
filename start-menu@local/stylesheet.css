@@ -1,0 +1,222 @@
+/* Start Menu – tema escuro no estilo Windows 11 */
+
+.sm-start-icon { icon-size: 18px; }
+.sm-icon-accent { color: -st-accent-color; }
+.sm-icon-blue { color: #4cc2ff; }
+
+.sm-menu {
+  height: 720px;
+  background-color: rgba(36, 36, 38, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.30);
+  color: #ffffff;
+  font-size: 10pt;
+}
+
+.sm-body { padding: 26px 32px 8px 32px; spacing: 6px; }
+
+/* Busca */
+.sm-search {
+  min-height: 34px;
+  padding: 4px 14px;
+  border-radius: 18px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-bottom: 2px solid -st-accent-color;
+  box-shadow: none;
+  color: #ffffff;
+  caret-color: #ffffff;
+  selection-background-color: #0078d4;
+  selected-color: #ffffff;
+  margin-bottom: 14px;
+}
+.sm-search:focus { background-color: rgba(30, 30, 30, 0.9); border-color: rgba(255, 255, 255, 0.07); border-bottom-color: -st-accent-color; box-shadow: none; }
+.sm-search StLabel.hint-text { color: rgba(255, 255, 255, 0.55); }
+.sm-search-icon { icon-size: 16px; color: rgba(255, 255, 255, 0.75); padding-right: 8px; }
+
+/* Cabeçalhos de seção */
+.sm-section-header { padding: 8px 18px 6px 18px; }
+.sm-section-title { font-weight: 600; font-size: 10.5pt; }
+
+.sm-pill {
+  border-radius: 4px;
+  padding: 3px 8px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+.sm-pill:hover, .sm-pill:focus { background-color: rgba(255, 255, 255, 0.10); }
+.sm-pill:active { background-color: rgba(255, 255, 255, 0.04); }
+.sm-pill-content { spacing: 6px; }
+.sm-pill-label { font-size: 9pt; }
+.sm-pill-icon { icon-size: 10px; }
+
+/* Fixados */
+.sm-pinned-grid { spacing: 0; padding: 4px 0; }
+.sm-pinned-row { spacing: 0; }
+.sm-tile {
+  width: 92px;
+  height: 96px;
+  border-radius: 4px;
+  padding: 10px 4px 6px 4px;
+}
+.sm-tile:hover, .sm-tile:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sm-tile:active { background-color: rgba(255, 255, 255, 0.03); }
+.sm-tile-content { spacing: 10px; }
+.sm-tile-label { font-size: 9pt; text-align: center; max-width: 84px; }
+
+/* Recomendado: abas */
+.sm-rec-header { padding-left: 12px; }
+.sm-tabs { spacing: 4px; }
+.sm-tab {
+  border-radius: 4px;
+  padding: 4px 8px 2px 8px;
+  font-weight: 600;
+  font-size: 10.5pt;
+  color: rgba(255, 255, 255, 0.6);
+}
+.sm-tab-box { spacing: 3px; }
+.sm-tab-line { width: 18px; height: 3px; border-radius: 2px; }
+.sm-tab:checked .sm-tab-line { background-color: -st-accent-color; }
+.sm-accent-blue .sm-tab:checked .sm-tab-line { background-color: #4cc2ff; }
+.sm-light.sm-accent-blue .sm-tab:checked .sm-tab-line { background-color: #0067c0; }
+.sm-tab:hover, .sm-tab:focus { background-color: rgba(255, 255, 255, 0.06); color: #ffffff; }
+.sm-tab:checked { color: #ffffff; }
+.sm-badge {
+  margin-left: 10px;
+  padding: 1px 7px;
+  border-radius: 99px;
+  font-size: 8pt;
+  font-weight: 600;
+  background-color: -st-accent-color;
+  color: -st-accent-fg-color;
+}
+
+/* Recomendado */
+.sm-recent-grid { spacing: 2px; padding-top: 4px; }
+.sm-recent-row { spacing: 8px; }
+.sm-recent {
+  width: 270px;
+  border-radius: 4px;
+  padding: 8px 12px;
+}
+.sm-recent:hover, .sm-recent:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sm-recent-content { spacing: 14px; }
+
+/* Listas (todos os apps / busca) */
+.sm-list-scroll { padding-top: 4px; }
+.sm-list { spacing: 0; padding: 0 18px 12px 18px; }
+.sm-letter {
+  font-weight: 600;
+  font-size: 9.5pt;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 12px 10px 4px 10px;
+}
+.sm-row { border-radius: 4px; padding: 6px 10px; }
+.sm-row:hover, .sm-row:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sm-row-content { spacing: 14px; }
+.sm-row-big { padding: 8px 0; spacing: 16px; }
+.sm-row-label { font-size: 10pt; }
+.sm-row-sub { font-size: 8.5pt; color: rgba(255, 255, 255, 0.6); }
+
+.sm-empty { color: rgba(255, 255, 255, 0.6); padding: 16px 18px; font-size: 9.5pt; }
+
+/* Rodapé */
+.sm-footer {
+  height: 64px;
+  padding: 0 48px;
+  background-color: rgba(0, 0, 0, 0.22);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 0 0 10px 10px;
+  spacing: 4px;
+}
+.sm-footer-btn { border-radius: 4px; color: #ffffff; }
+.sm-footer-btn:hover, .sm-footer-btn:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sm-footer-btn:active { background-color: rgba(255, 255, 255, 0.03); }
+.sm-user-btn { padding: 4px 12px; margin: 8px 0; }
+.sm-user-box { spacing: 12px; }
+.sm-avatar { icon-size: 32px; border-radius: 99px; min-width: 32px; min-height: 32px; }
+.sm-user-name { font-size: 9.5pt; }
+.sm-icon-btn { width: 40px; height: 40px; margin: 12px 0; }
+.sm-footer-icon { icon-size: 16px; }
+
+/* Popups (contexto / energia) */
+.sm-popup {
+  min-width: 200px;
+  padding: 4px;
+  background-color: rgba(44, 44, 44, 0.99);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+.sm-popup-item { border-radius: 4px; padding: 7px 12px; }
+.sm-popup-separator { height: 1px; margin: 4px 8px; background-color: rgba(255, 255, 255, 0.10); }
+.sm-popup-item:hover, .sm-popup-item:focus { background-color: rgba(255, 255, 255, 0.08); }
+.sm-popup-content { spacing: 12px; }
+.sm-popup-icon { icon-size: 16px; }
+.sm-popup-label { font-size: 9.5pt; }
+
+/* Destaque azul (estilo Windows) em vez da cor do sistema */
+.sm-accent-blue .sm-search,
+.sm-accent-blue .sm-search:focus { border-bottom-color: #4cc2ff; }
+
+/* ------------------------------------------------------------------ */
+/* Tema claro                                                          */
+.sm-light .sm-menu {
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  color: #1b1b1b;
+}
+.sm-light .sm-search {
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 2px solid -st-accent-color;
+  color: #1b1b1b;
+  caret-color: #1b1b1b;
+}
+.sm-light .sm-search:focus {
+  background-color: #ffffff;
+  border-color: rgba(0, 0, 0, 0.08);
+  border-bottom-color: -st-accent-color;
+}
+.sm-light.sm-accent-blue .sm-search,
+.sm-light.sm-accent-blue .sm-search:focus { border-bottom-color: #0067c0; }
+.sm-light .sm-search StLabel.hint-text { color: rgba(0, 0, 0, 0.55); }
+.sm-light .sm-search-icon { color: rgba(0, 0, 0, 0.7); }
+
+.sm-light .sm-pill {
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  color: #1b1b1b;
+}
+.sm-light .sm-pill:hover, .sm-light .sm-pill:focus { background-color: rgba(255, 255, 255, 1); }
+.sm-light .sm-pill:active { background-color: rgba(0, 0, 0, 0.04); }
+
+.sm-light .sm-tile:hover, .sm-light .sm-tile:focus,
+.sm-light .sm-recent:hover, .sm-light .sm-recent:focus,
+.sm-light .sm-row:hover, .sm-light .sm-row:focus,
+.sm-light .sm-footer-btn:hover, .sm-light .sm-footer-btn:focus { background-color: rgba(0, 0, 0, 0.05); }
+.sm-light .sm-tile:active, .sm-light .sm-footer-btn:active { background-color: rgba(0, 0, 0, 0.03); }
+
+.sm-light .sm-tab { color: rgba(0, 0, 0, 0.55); }
+.sm-light .sm-tab:hover, .sm-light .sm-tab:focus { background-color: rgba(0, 0, 0, 0.05); color: #1b1b1b; }
+.sm-light .sm-tab:checked { color: #1b1b1b; }
+.sm-light .sm-letter { color: rgba(0, 0, 0, 0.85); }
+.sm-light .sm-row-sub, .sm-light .sm-empty { color: rgba(0, 0, 0, 0.6); }
+
+.sm-light .sm-footer {
+  background-color: rgba(0, 0, 0, 0.035);
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+.sm-light .sm-footer-btn { color: #1b1b1b; }
+
+.sm-light .sm-popup {
+  background-color: rgba(249, 249, 249, 0.99);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  color: #1b1b1b;
+}
+.sm-light .sm-popup-separator { background-color: rgba(0, 0, 0, 0.08); }
+.sm-light .sm-popup-item:hover, .sm-light .sm-popup-item:focus { background-color: rgba(0, 0, 0, 0.05); }

@@ -1,0 +1,311 @@
+/* Pesquisa com IA – estilo Windows 11. Escuro por padrão; .sr-light sobrepõe.
+   O botão da barra segue o tema da barra (.tb-light no ancestral). */
+
+/* ---- botão na barra ---------------------------------------------------- */
+.sr-bar-button {
+  border-radius: 4px;
+  color: #ffffff;
+  transition-duration: 100ms;
+}
+.sr-bar-button:hover, .sr-bar-button:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sr-bar-button:active { background-color: rgba(255, 255, 255, 0.03); }
+.sr-bar-box {
+  border-radius: 999px;
+  padding: 0 14px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 0 2px;
+}
+.sr-bar-box:hover, .sr-bar-box:focus { background-color: rgba(255, 255, 255, 0.10); }
+.sr-bar-content { spacing: 10px; }
+.sr-bar-icon { icon-size: 16px; }
+.sr-bar-label { font-size: 9.5pt; color: rgba(255, 255, 255, 0.72); }
+
+.tb-light .sr-bar-button { color: #1b1b1b; }
+.tb-light .sr-bar-button:hover, .tb-light .sr-bar-button:focus { background-color: rgba(0, 0, 0, 0.05); }
+.tb-light .sr-bar-box { background-color: rgba(255, 255, 255, 0.85); border: 1px solid rgba(0, 0, 0, 0.08); }
+.tb-light .sr-bar-box:hover, .tb-light .sr-bar-box:focus { background-color: rgba(255, 255, 255, 1); }
+.tb-light .sr-bar-label { color: rgba(0, 0, 0, 0.62); }
+
+/* ---- painel ------------------------------------------------------------ */
+.sr-panel {
+  background-color: rgb(36, 36, 38);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  font-size: 10pt;
+  padding: 12px 14px 14px 14px;
+  spacing: 8px;
+}
+
+/* abas */
+.sr-head { spacing: 4px; padding-bottom: 2px; }
+.sr-tab {
+  border-radius: 6px;
+  padding: 5px 12px;
+  color: rgba(255, 255, 255, 0.85);
+}
+.sr-tab:hover, .sr-tab:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sr-tab-active { background-color: rgba(255, 255, 255, 0.09); color: #ffffff; }
+.sr-tab-active .sr-tab-label { font-weight: 600; }
+.sr-tab-box { spacing: 8px; }
+.sr-tab-icon { icon-size: 16px; }
+.sr-tab-label { font-size: 9.5pt; }
+
+.sr-icon-btn {
+  border-radius: 6px;
+  padding: 6px;
+  color: #ffffff;
+}
+.sr-icon-btn:hover, .sr-icon-btn:focus { background-color: rgba(255, 255, 255, 0.08); }
+.sr-icon-btn-icon { icon-size: 16px; }
+
+/* campos */
+.sr-entry {
+  border-radius: 999px;
+  padding: 8px 14px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 2px solid -st-accent-color;
+  color: #ffffff;
+  caret-color: #ffffff;
+  selection-background-color: -st-accent-color;
+  selected-color: #ffffff;
+  font-size: 10.5pt;
+}
+.sr-entry:focus { background-color: rgba(30, 30, 32, 1); }
+.sr-entry .sr-entry-icon { icon-size: 16px; padding-right: 8px; color: rgba(255, 255, 255, 0.7); }
+.sr-accent-blue .sr-entry { border-bottom-color: #4cc2ff; }
+
+.sr-scroll { padding: 2px 0; }
+.sr-results { spacing: 6px; padding-right: 6px; }
+
+/* resultados */
+.sr-group { spacing: 1px; }
+.sr-group-title {
+  font-size: 9pt;
+  font-weight: 600;
+  padding: 8px 8px 4px 8px;
+}
+.sr-row {
+  border-radius: 4px;
+  padding: 7px 10px;
+  color: #ffffff;
+}
+.sr-row:hover { background-color: rgba(255, 255, 255, 0.06); }
+.sr-row.sr-selected { background-color: rgba(255, 255, 255, 0.09); }
+.sr-row-big { padding: 10px; }
+.sr-row-box { spacing: 12px; }
+.sr-row-name { font-size: 10pt; }
+.sr-row-name-big { font-size: 11pt; font-weight: 600; }
+.sr-row-desc { font-size: 8.5pt; color: rgba(255, 255, 255, 0.62); }
+.sr-ai-row { border: 1px solid rgba(255, 255, 255, 0.07); margin-bottom: 2px; }
+.sr-ai-row .sr-row-icon { color: -st-accent-color; }
+.sr-accent-blue .sr-ai-row .sr-row-icon { color: #4cc2ff; }
+.sr-empty { padding: 12px 8px; color: rgba(255, 255, 255, 0.62); }
+
+.sr-fav-grid { spacing: 4px; padding: 2px 4px 8px 4px; }
+.sr-fav { border-radius: 4px; padding: 8px 6px; width: 72px; }
+.sr-fav:hover, .sr-fav:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sr-fav-box { spacing: 6px; }
+.sr-fav-label { font-size: 8.5pt; max-width: 68px; }
+.sr-hint { spacing: 6px; padding: 10px 8px; }
+.sr-hint-text { font-size: 9pt; color: rgba(255, 255, 255, 0.62); }
+
+/* chat */
+.sr-net-note {
+  spacing: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+.sr-net-icon { icon-size: 14px; color: rgba(255, 255, 255, 0.7); }
+.sr-net-label { font-size: 8.5pt; color: rgba(255, 255, 255, 0.7); }
+.sr-chat-list { spacing: 10px; padding: 6px 6px 6px 0; }
+.sr-chat-empty { spacing: 10px; padding: 40px 30px; }
+.sr-chat-empty-icon { icon-size: 32px; color: -st-accent-color; }
+.sr-accent-blue .sr-chat-empty-icon { color: #4cc2ff; }
+
+.sr-msg { font-size: 10pt; }
+.sr-msg-user {
+  background-color: -st-accent-color;
+  color: #ffffff;
+  border-radius: 12px 12px 4px 12px;
+  padding: 8px 12px;
+  max-width: 460px;
+}
+.sr-accent-blue .sr-msg-user { background-color: #0067c0; }
+.sr-msg-ai {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  padding: 8px 12px 10px 12px;
+  spacing: 6px;
+}
+.sr-msg-head { spacing: 6px; }
+.sr-msg-ai-icon { icon-size: 14px; color: -st-accent-color; }
+.sr-accent-blue .sr-msg-ai-icon { color: #4cc2ff; }
+.sr-msg-model { font-size: 8pt; color: rgba(255, 255, 255, 0.55); }
+.sr-msg-body { spacing: 8px; }
+.sr-msg-text { font-size: 10pt; }
+.sr-msg-status { font-size: 9pt; color: rgba(255, 255, 255, 0.55); font-style: italic; }
+.sr-msg-note { font-size: 9pt; color: rgba(255, 255, 255, 0.55); padding: 0 4px; }
+.sr-msg-foot { spacing: 4px; padding-top: 2px; }
+.sr-code {
+  background-color: rgba(0, 0, 0, 0.30);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+.sr-code-text { font-family: monospace; font-size: 9pt; }
+
+.sr-chat-tools { spacing: 6px; padding-top: 4px; }
+.sr-chat-input-row { spacing: 6px; }
+.sr-chat-entry { border-radius: 8px; }
+.sr-send {
+  background-color: -st-accent-color;
+  border-radius: 999px;
+  padding: 8px;
+  color: #ffffff;
+}
+.sr-send:hover { background-color: -st-accent-color; color: #ffffff; }
+.sr-accent-blue .sr-send { background-color: #0067c0; }
+.sr-send.sr-stop { background-color: #c42b1c; }
+
+/* pílulas (botões pequenos) */
+.sr-pill {
+  border-radius: 6px;
+  padding: 5px 10px;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.sr-pill:hover, .sr-pill:focus { background-color: rgba(255, 255, 255, 0.11); }
+.sr-pill-small { padding: 3px 8px; }
+.sr-pill-small .sr-pill-label { font-size: 8.5pt; }
+.sr-pill-box { spacing: 6px; }
+.sr-pill-icon { icon-size: 14px; }
+.sr-pill-label { font-size: 9pt; }
+.sr-pill-accent { background-color: -st-accent-color; border-color: transparent; }
+.sr-pill-accent:hover, .sr-pill-accent:focus { background-color: -st-accent-color; }
+.sr-accent-blue .sr-pill-accent { background-color: #0067c0; }
+.sr-model-btn .sr-pill-label { max-width: 360px; }
+
+/* cartões: ferramenta, confirmação, erro */
+.sr-card {
+  border-radius: 8px;
+  padding: 8px 12px;
+  spacing: 4px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.sr-card-head { spacing: 8px; }
+.sr-card-icon { icon-size: 16px; }
+.sr-card-title { font-size: 9.5pt; font-weight: 600; }
+.sr-card-detail { font-size: 9pt; color: rgba(255, 255, 255, 0.7); }
+.sr-card-lines { font-size: 8.5pt; color: rgba(255, 255, 255, 0.62); padding-left: 24px; }
+.sr-card-sent { font-size: 8pt; color: rgba(255, 255, 255, 0.45); padding-left: 24px; }
+.sr-card-buttons { spacing: 6px; padding-top: 4px; }
+.sr-tool .sr-card-icon { color: rgba(255, 255, 255, 0.7); }
+.sr-tool-error .sr-card-icon { color: #f5a623; }
+.sr-confirm { border-color: -st-accent-color; background-color: rgba(255, 255, 255, 0.05); }
+.sr-accent-blue .sr-confirm { border-color: #4cc2ff; }
+.sr-confirm-yes, .sr-confirm-no { border-color: rgba(255, 255, 255, 0.08); }
+.sr-error { border-color: rgba(255, 153, 164, 0.5); background-color: rgba(196, 43, 28, 0.12); }
+.sr-error .sr-card-icon { color: #ff99a4; }
+
+/* menu de modelos */
+.sr-menu {
+  min-width: 260px;
+  padding: 4px;
+  background-color: rgb(44, 44, 44);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+.sr-menu-title { font-size: 8.5pt; font-weight: 600; padding: 6px 10px 2px 10px; color: rgba(255, 255, 255, 0.7); }
+.sr-menu-note { font-size: 8.5pt; padding: 2px 10px 6px 10px; color: rgba(255, 255, 255, 0.5); }
+.sr-menu-item { border-radius: 4px; padding: 6px 10px; color: #ffffff; }
+.sr-menu-item:hover, .sr-menu-item:focus { background-color: rgba(255, 255, 255, 0.08); }
+.sr-menu-item-on .sr-pill-label { font-weight: 600; }
+.sr-menu { spacing: 4px; }
+.sr-menu-search { border-radius: 6px; padding: 6px 10px; margin: 4px 4px 2px 4px; font-size: 9.5pt; }
+.sr-menu-scroll { padding-right: 4px; }
+
+/* ---- tema claro -------------------------------------------------------- */
+.sr-light .sr-panel {
+  background-color: rgb(243, 243, 243);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+  color: #1b1b1b;
+}
+.sr-light .sr-tab, .sr-light .sr-icon-btn, .sr-light .sr-row, .sr-light .sr-pill,
+.sr-light .sr-menu-item { color: #1b1b1b; }
+.sr-light .sr-tab:hover, .sr-light .sr-tab:focus, .sr-light .sr-icon-btn:hover, .sr-light .sr-icon-btn:focus,
+.sr-light .sr-row:hover, .sr-light .sr-fav:hover, .sr-light .sr-fav:focus,
+.sr-light .sr-menu-item:hover, .sr-light .sr-menu-item:focus { background-color: rgba(0, 0, 0, 0.05); }
+.sr-light .sr-tab-active, .sr-light .sr-row.sr-selected { background-color: rgba(0, 0, 0, 0.07); }
+.sr-light .sr-entry {
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 2px solid -st-accent-color;
+  color: #1b1b1b;
+  caret-color: #1b1b1b;
+}
+.sr-light.sr-accent-blue .sr-entry { border-bottom-color: #0067c0; }
+.sr-light .sr-entry:focus { background-color: #ffffff; }
+.sr-light .sr-entry .sr-entry-icon { color: rgba(0, 0, 0, 0.6); }
+.sr-light .sr-row-desc, .sr-light .sr-hint-text, .sr-light .sr-empty,
+.sr-light .sr-net-label, .sr-light .sr-card-detail, .sr-light .sr-menu-title { color: rgba(0, 0, 0, 0.6); }
+.sr-light .sr-net-icon { color: rgba(0, 0, 0, 0.6); }
+.sr-light .sr-net-note { background-color: rgba(0, 0, 0, 0.035); }
+.sr-light .sr-ai-row { border: 1px solid rgba(0, 0, 0, 0.07); }
+.sr-light.sr-accent-blue .sr-ai-row .sr-row-icon, .sr-light.sr-accent-blue .sr-msg-ai-icon,
+.sr-light.sr-accent-blue .sr-chat-empty-icon { color: #0067c0; }
+.sr-light .sr-msg-ai { background-color: rgba(255, 255, 255, 0.75); border: 1px solid rgba(0, 0, 0, 0.06); }
+.sr-light .sr-msg-model, .sr-light .sr-msg-status, .sr-light .sr-msg-note,
+.sr-light .sr-card-lines, .sr-light .sr-menu-note { color: rgba(0, 0, 0, 0.55); }
+.sr-light .sr-card-sent { color: rgba(0, 0, 0, 0.42); }
+.sr-light .sr-code { background-color: rgba(0, 0, 0, 0.06); }
+.sr-light .sr-pill { background-color: rgba(255, 255, 255, 0.85); border: 1px solid rgba(0, 0, 0, 0.08); }
+.sr-light .sr-pill:hover, .sr-light .sr-pill:focus { background-color: #ffffff; }
+.sr-light .sr-pill-accent { color: #ffffff; background-color: -st-accent-color; border-color: transparent; }
+.sr-light.sr-accent-blue .sr-pill-accent { background-color: #0067c0; }
+.sr-light .sr-card { background-color: rgba(255, 255, 255, 0.6); border: 1px solid rgba(0, 0, 0, 0.08); }
+.sr-light .sr-confirm { border-color: -st-accent-color; }
+.sr-light.sr-accent-blue .sr-confirm { border-color: #0067c0; }
+.sr-light .sr-confirm-yes, .sr-light .sr-confirm-no { border-color: rgba(0, 0, 0, 0.08); }
+.sr-light .sr-tool .sr-card-icon { color: rgba(0, 0, 0, 0.6); }
+.sr-light .sr-error { border-color: rgba(196, 43, 28, 0.4); background-color: rgba(196, 43, 28, 0.06); }
+.sr-light .sr-error .sr-card-icon { color: #c42b1c; }
+.sr-light .sr-menu {
+  background-color: rgb(249, 249, 249);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  color: #1b1b1b;
+}
+
+/* ---- raciocínio, progresso, rodapé do menu ----------------------------- */
+.sr-think { spacing: 4px; }
+.sr-think-btn { border-radius: 4px; padding: 2px 6px 2px 2px; color: rgba(255, 255, 255, 0.6); }
+.sr-think-btn:hover, .sr-think-btn:focus { background-color: rgba(255, 255, 255, 0.06); }
+.sr-think-head { spacing: 4px; }
+.sr-think-arrow { icon-size: 12px; }
+.sr-think-label { font-size: 8.5pt; font-style: italic; }
+.sr-think-text {
+  font-size: 8.5pt;
+  color: rgba(255, 255, 255, 0.6);
+  border-left: 2px solid rgba(255, 255, 255, 0.15);
+  padding: 2px 0 2px 10px;
+  margin-left: 6px;
+}
+.sr-card-progress { font-size: 8.5pt; font-family: monospace; color: rgba(255, 255, 255, 0.6); padding-left: 24px; }
+.sr-menu-foot { spacing: 4px; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 4px; }
+.sr-menu-hint { padding: 4px 10px 6px 10px; }
+
+.sr-light .sr-think-btn { color: rgba(0, 0, 0, 0.55); }
+.sr-light .sr-think-btn:hover, .sr-light .sr-think-btn:focus { background-color: rgba(0, 0, 0, 0.05); }
+.sr-light .sr-think-text { color: rgba(0, 0, 0, 0.58); border-left-color: rgba(0, 0, 0, 0.15); }
+.sr-light .sr-card-progress { color: rgba(0, 0, 0, 0.55); }
+.sr-light .sr-menu-foot { border-top-color: rgba(0, 0, 0, 0.08); }

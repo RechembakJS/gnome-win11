@@ -1,0 +1,11 @@
+{
+  "uuid": "start-menu@local",
+  "name": "Start Menu (estilo Windows 11)",
+  "description": "Menu iniciar no estilo do Windows 11, aberto centralizado acima da barra de tarefas. Abre com a tecla Super.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "version": 2,
+  "settings-schema": "org.gnome.shell.extensions.start-menu"
+}

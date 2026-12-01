@@ -1,0 +1,11 @@
+{
+  "uuid": "taskbar@local",
+  "name": "Barra de tarefas (estilo Windows 11)",
+  "description": "Barra de tarefas inferior no estilo do Windows 11, com ícones centralizados, prévia de janelas, relógio e bandeja. Funciona junto com o menu Iniciar start-menu@local.",
+  "shell-version": [
+    "50",
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.taskbar"
+}

@@ -1,0 +1,7 @@
+{
+  "uuid": "test-helper@local",
+  "name": "Test helper (somente no shell de teste)",
+  "description": "Liga o unsafe-mode para permitir Eval/Screenshot via D-Bus. NUNCA ative na sessão real.",
+  "shell-version": ["50", "51"],
+  "version": 1
+}
