@@ -11,7 +11,7 @@
 # Para testar com uma cópia local:  WIN11_SOURCE=/caminho/arquivo.tar.gz ./install.sh
 set -euo pipefail
 
-REPO="${WIN11_REPO:RechembakJS/gnome-win11}"
+REPO="${WIN11_REPO:-RechembakJS/gnome-win11}"
 BRANCH="${WIN11_BRANCH:-main}"
 DEST="${XDG_DATA_HOME:-$HOME/.local/share}/win11-hub"
 BIN="$HOME/.local/bin"

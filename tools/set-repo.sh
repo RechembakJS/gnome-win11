@@ -5,16 +5,17 @@ set -euo pipefail
 [[ ${1:-} == */* ]] || { echo "uso: $0 DONO/NOME" >&2; exit 1; }
 cd "$(dirname "$0")/.."
 python3 - "$1" <<'PY'
-import json, re, sys
+import json, sys
 repo = sys.argv[1]
-m = json.load(open('extensions.json')); m['repo'] = repo
+m = json.load(open('extensions.json'))
+# troca o valor atual (e o marcador original) pelo novo, exatamente
+olds = {m.get('repo', ''), 'SEU_USUARIO/gnome-win11'} - {'', repo}
+m['repo'] = repo
 json.dump(m, open('extensions.json', 'w'), indent=2, ensure_ascii=False); open('extensions.json', 'a').write('\n')
 for f in ['install.sh', 'README.md']:
-    try:
-        s = open(f).read()
-    except FileNotFoundError:
-        continue
-    s = re.sub(r'[A-Za-z0-9_.-]+/gnome-win11(?=[/"}\s)])|SEU_USUARIO/[A-Za-z0-9_.-]+', repo, s)
+    s = open(f).read()
+    for o in olds:
+        s = s.replace(o, repo)
     open(f, 'w').write(s)
 print('repositório definido:', repo)
 PY
